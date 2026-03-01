@@ -6,7 +6,8 @@ categories: [Algorithm, Sort]
 tags: [Heap_Sort]
 math: true
 ---
-### **Step1 What is heap?**
+
+## **Step1 What is heap?**
 
 To understand the definition of the heap, it is necessary to learn about binary tree, especially the complete binary tree.
 From Wiki:
@@ -19,7 +20,7 @@ So the heap is a complete binary tree. At here, if you learn about binary tree, 
 
 There are two types of heap: Max Heap and Min Heap. The max heap means that the largest one must at the root of the tree and the value of parent node should greater than or equal to the values of its children. Min heap is the opposite of the max heap.
 
-### **Step2 How to max heapify"**
+## **Step2 How to max heapify"**
 
 As we know that, we need a max heap. So the question is: How can we get the max heap? This process is max heapify. Attention: the index of the tree node start from 0, the index of root is 0.
 
@@ -46,7 +47,7 @@ void max_heapify(int start, int end, vector<int>& arr)
     }
 ```
 
-### **Step3 Implement Heap Sort**
+## **Step3 Implement Heap Sort**
 
 Initailly, we should heapify from the last dad. From son = dad * 2 + 1, we know that dad = son / 2 - 1. Using loops, we can heapify from the bottom to the root.
 
@@ -67,7 +68,7 @@ void heap_sort(vector<int>& arr)
     }
 ```
 
-### **The whole code**
+## **The whole code**
 
 ```c++
 #include <iostream>
@@ -103,6 +104,6 @@ class Heap_Sort{
 };
 ```
 
-### **Time complexity**
+## **Time complexity**
 
 The heap is the Binary Tree, whose height is $\log_2 n$ -> O($\log n$). In every level, we need to compare and swap $O(1)$ times. And we need to call max heapify n times to exclude the max element. So the time complexity is $O(n \log n)$, no matter the best, the worst, and the average.
